@@ -8,17 +8,16 @@ import { navLinks, socials } from "@/data/links";
 
 export default function Footer() {
   const footerRef = useRef<HTMLElement>(null);
+  const [year, setYear] = useState(2026);
+
+  useEffect(() => {
+    setYear(new Date().getFullYear());
+  }, []);
 
   useEffect(() => {
     const footer = footerRef.current;
     if (!footer) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-      const [year, setYear] = useState(2026);
-
-  useEffect(() => {
-    setYear(new Date().getFullYear());
-  }, []);
 
     const ctx = gsap.context(() => {}, footer);
 
@@ -56,7 +55,10 @@ export default function Footer() {
           />
         </Link>
 
-        <nav data-footer className="flex flex-wrap justify-center gap-6 text-sm uppercase tracking-widest">
+        <nav
+          data-footer
+          className="flex flex-wrap justify-center gap-6 text-sm uppercase tracking-widest"
+        >
           {navLinks.map((link) => (
             <Link key={link.href} href={link.href}>
               {link.label}
@@ -66,14 +68,23 @@ export default function Footer() {
 
         <div data-footer className="flex gap-6">
           {socials.map(({ label, href, Icon }) => (
-            <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label}>
+            <a
+              key={label}
+              href={href}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={label}
+            >
               <Icon size={22} />
             </a>
           ))}
         </div>
 
-        <div data-footer className="flex w-full flex-col items-center gap-3 border-t pt-6 text-sm md:flex-row md:justify-between">
-                    <p>© {year} RaseBeauty. All rights reserved.</p>
+        <div
+          data-footer
+          className="flex w-full flex-col items-center gap-3 border-t pt-6 text-sm md:flex-row md:justify-between"
+        >
+          <p>© {year} RaseBeauty. All rights reserved.</p>
           <Link href="/privacy-policy">Privacy Policy</Link>
         </div>
       </div>
