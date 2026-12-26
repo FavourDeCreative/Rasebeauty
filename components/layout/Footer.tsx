@@ -43,7 +43,7 @@ export default function Footer() {
   }, []);
 
   return (
-    <footer ref={footerRef} className="border-t px-6 py-12">
+        <footer ref={footerRef} className="border-t px-6 pb-24 pt-12">
       <div className="mx-auto flex max-w-7xl flex-col items-center gap-8 text-center">
         <Link data-footer href="/" aria-label="RaseBeauty home">
           <Image

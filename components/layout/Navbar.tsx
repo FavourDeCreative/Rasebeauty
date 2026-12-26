@@ -43,6 +43,14 @@ function SocialLinks() {
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
+    const [hidden, setHidden] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => setHidden(window.scrollY > 10);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   const headerRef = useRef<HTMLElement>(null);
   const overlayRef = useRef<HTMLDivElement>(null);
@@ -121,7 +129,12 @@ export default function Navbar() {
 
   return (
     <>
-      <header ref={headerRef} className="sticky top-0 z-40 border-b backdrop-blur-md">
+      <header
+        ref={headerRef}
+        className={`sticky top-0 z-40 backdrop-blur-md transition-transform duration-300 focus-within:translate-y-0 ${
+          hidden ? "-translate-y-full" : "translate-y-0"
+        }`}
+      >
         <div className="relative mx-auto flex h-24 max-w-7xl items-center justify-between px-4 lg:h-28 lg:px-6">
           {/* Left: nav links (desktop) */}
           <nav className="hidden gap-6 text-sm uppercase tracking-widest lg:flex">
