@@ -1,5 +1,6 @@
 import Image from "next/image";
 import type { Product } from "@/data";
+import CartButton from "@/components/ui/CartButton";
 
 export default function ProductCard({ product }: { product: Product }) {
   const price = new Intl.NumberFormat("en-NG", {
@@ -34,14 +35,11 @@ export default function ProductCard({ product }: { product: Product }) {
         <p className="text-sm">
           {product.notes} · {product.size}
         </p>
-        <a
+                <CartButton
           href={`https://wa.me/2340000000000?text=${message}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-auto rounded-full border py-2 text-center text-sm"
-        >
-          Order on WhatsApp
-        </a>
+          label="Order now"
+          className="mt-auto rounded-full border text-sm"
+        />
       </div>
     </article>
   );

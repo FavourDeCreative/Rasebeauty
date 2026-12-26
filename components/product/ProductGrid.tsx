@@ -43,7 +43,7 @@ export default function ProductGrid() {
             onClick={() => setActive(tab)}
             aria-pressed={active === tab}
             className={`rounded-full border px-5 py-2 text-sm ${
-              active === tab ? "font-semibold underline underline-offset-4" : ""
+              active === tab ? "font-semibold underline  btn1 underline-offset-4" : ""
             }`}
           >
             {tab}

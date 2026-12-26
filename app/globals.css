@@ -7,6 +7,8 @@
   --sc: #68151A;
   --hv: #44090E;
   --acc: #0f3d3a;
+  --whp: #02850d;
+  --wt: #ffffff;
 }
 html{
   scroll-behavior: smooth;
@@ -46,4 +48,28 @@ body{
 .bgc:hover{
   transform: scale(1.1);
   transition: all 0.3s ease-in-out;
+}
+
+.cart{
+  color: var(--wt);
+}
+
+.whatsapp{
+  color: var(--whp);
+}
+
+.txt{
+  color: var(--wt);
+}
+
+.btn1{
+  background: var(--sc);
+  color: var(--wt);
+  text-decoration: none;
+}
+
+.btn2{
+  background: var(--acc);
+  color: var(--wt);
+  text-decoration: none;
 }
