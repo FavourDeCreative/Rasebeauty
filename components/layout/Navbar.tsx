@@ -16,9 +16,9 @@ const navLinks = [
 ];
 
 const socials = [
-  { label: "Instagram", href: "https://instagram.com/", Icon: FaInstagram },
+  { label: "Instagram", href: "https://www.instagram.com/rasebeauty_scents/", Icon: FaInstagram },
   { label: "TikTok", href: "https://tiktok.com/", Icon: FaTiktok },
-  { label: "WhatsApp", href: "https://wa.me/2340000000000", Icon: FaWhatsapp },
+  { label: "WhatsApp", href: "https://api.whatsapp.com/send/?phone=2347035094342&text&type=phone_number&app_absent=0&wame_ctl=1&s=t", Icon: FaWhatsapp },
 ];
 
 function SocialLinks() {

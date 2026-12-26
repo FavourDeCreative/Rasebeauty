@@ -32,22 +32,24 @@ body{
 
 .bgg{
   background: var(--pc);
-  color: var(--bg);
+  color: var(--wt);
 }
 
 .bgg:hover{
   transform: scale(1.1);
   transition: all 0.3s ease-in-out;
+  background: var(--acc);
 }
 
 .bgc{
   background: var(--acc);
-  color: var(--bg);
+  color: var(--wt);
 }
 
 .bgc:hover{
   transform: scale(1.1);
   transition: all 0.3s ease-in-out;
+  background: var(--hv);
 }
 
 .cart{
