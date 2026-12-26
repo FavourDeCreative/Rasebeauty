@@ -166,7 +166,7 @@ export default function PerfumeScene() {
     particleGeometry.setAttribute("position", new THREE.BufferAttribute(positions, 3));
     const particleMaterial = new THREE.PointsMaterial({
       map: dotTexture,
-      size: 0.05,
+      size: 0.09,
       transparent: true,
       opacity: 0.8,
       depthWrite: false,
