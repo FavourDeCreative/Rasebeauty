@@ -9,9 +9,9 @@ import { perfumes } from "@/data/perfumes";
 
 // Put your brand colors here
 const COLORS = {
-  bottle: "#100202",
+  bottle: "#0f3d3a",
   cap: "#44090E", // cap and neck
-  particles: "#0f3d3a",
+  particles: "#68151A",
   label: "#ffffff",
 };
 
