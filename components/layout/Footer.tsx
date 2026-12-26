@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import gsap from "gsap";
@@ -13,6 +13,12 @@ export default function Footer() {
     const footer = footerRef.current;
     if (!footer) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+      const [year, setYear] = useState(2026);
+
+  useEffect(() => {
+    setYear(new Date().getFullYear());
+  }, []);
 
     const ctx = gsap.context(() => {}, footer);
 
@@ -67,7 +73,7 @@ export default function Footer() {
         </div>
 
         <div data-footer className="flex w-full flex-col items-center gap-3 border-t pt-6 text-sm md:flex-row md:justify-between">
-          <p>© {new Date().getFullYear()} RaseBeauty. All rights reserved.</p>
+                    <p>© {year} RaseBeauty. All rights reserved.</p>
           <Link href="/privacy-policy">Privacy Policy</Link>
         </div>
       </div>
