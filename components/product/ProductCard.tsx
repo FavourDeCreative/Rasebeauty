@@ -93,7 +93,7 @@ export default function ProductCard({ product }: { product: Product }) {
         </p>
         <div data-reveal className="mt-auto flex flex-col">
           <CartButton
-            href={`https://wa.me/2340000000000?text=${message}`}
+            href={`https://wa.me/2347035094342?text=${message}`}
             label="Order now"
             className="rounded-full border text-sm"
           />
